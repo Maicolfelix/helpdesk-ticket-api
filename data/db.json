@@ -1,0 +1,40 @@
+{
+  "tickets": [
+    {
+      "id": "TCK-1001",
+      "title": "No puedo iniciar sesion",
+      "description": "El usuario reporta que recibe un error al intentar iniciar sesion en el portal.",
+      "status": "open",
+      "priority": "high",
+      "requester": {
+        "name": "Ana Torres",
+        "email": "ana@example.com"
+      },
+      "assignee": "Mesa de ayuda",
+      "tags": [
+        "login",
+        "account"
+      ],
+      "createdAt": "2026-07-01T14:20:00.000Z",
+      "updatedAt": "2026-07-01T14:20:00.000Z"
+    },
+    {
+      "id": "TCK-1002",
+      "title": "Solicitud de acceso a VPN",
+      "description": "El equipo comercial necesita acceso VPN para trabajar desde fuera de la oficina.",
+      "status": "in_progress",
+      "priority": "medium",
+      "requester": {
+        "name": "Carlos Ruiz",
+        "email": "carlos@example.com"
+      },
+      "assignee": "Infraestructura",
+      "tags": [
+        "vpn",
+        "access"
+      ],
+      "createdAt": "2026-07-02T09:10:00.000Z",
+      "updatedAt": "2026-07-02T10:30:00.000Z"
+    }
+  ]
+}

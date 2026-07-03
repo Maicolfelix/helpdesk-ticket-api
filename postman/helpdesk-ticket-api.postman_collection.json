@@ -1,0 +1,81 @@
+{
+  "info": {
+    "name": "Helpdesk Ticket API",
+    "description": "Coleccion para probar la API REST de tickets de soporte.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "ticketId",
+      "value": "TCK-1001"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health check",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/health"
+      }
+    },
+    {
+      "name": "List tickets",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/tickets?status=open&page=1&limit=10"
+      }
+    },
+    {
+      "name": "Get ticket by id",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/tickets/{{ticketId}}"
+      }
+    },
+    {
+      "name": "Create ticket",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"El correo corporativo no sincroniza\",\n  \"description\": \"El usuario indica que Outlook no sincroniza correos desde esta manana.\",\n  \"priority\": \"high\",\n  \"requester\": {\n    \"name\": \"Laura Gomez\",\n    \"email\": \"laura@example.com\"\n  },\n  \"assignee\": \"Mesa de ayuda\",\n  \"tags\": [\"email\", \"outlook\"]\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/tickets"
+      }
+    },
+    {
+      "name": "Update ticket",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"resolved\",\n  \"assignee\": \"Soporte nivel 2\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/tickets/{{ticketId}}"
+      }
+    },
+    {
+      "name": "Delete ticket",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/v1/tickets/{{ticketId}}"
+      }
+    }
+  ]
+}

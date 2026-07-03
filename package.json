@@ -1,0 +1,25 @@
+{
+  "name": "helpdesk-ticket-api",
+  "version": "1.0.0",
+  "description": "API REST profesional para gestion de tickets de soporte usando Node.js, HTTP y JSON.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests"
+  },
+  "keywords": [
+    "nodejs",
+    "api",
+    "rest",
+    "http",
+    "json",
+    "helpdesk",
+    "tickets"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

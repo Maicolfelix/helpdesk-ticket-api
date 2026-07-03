@@ -1,0 +1,14 @@
+{
+  "title": "El correo corporativo no sincroniza",
+  "description": "El usuario indica que Outlook no sincroniza correos desde esta manana.",
+  "priority": "high",
+  "requester": {
+    "name": "Laura Gomez",
+    "email": "laura@example.com"
+  },
+  "assignee": "Mesa de ayuda",
+  "tags": [
+    "email",
+    "outlook"
+  ]
+}
